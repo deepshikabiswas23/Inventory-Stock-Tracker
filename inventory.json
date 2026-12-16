@@ -1,0 +1,37 @@
+{
+    "Aisle A": {
+        "Bin 01": {
+            "ITM-1001": {
+                "name": "Wireless Mouse",
+                "quantity": 24,
+                "threshold": 10
+            },
+            "ITM-1002": {
+                "name": "USB-C Cable",
+                "quantity": 7,
+                "threshold": 12
+            }
+        },
+        "Bin 02": {
+            "ITM-1003": {
+                "name": "Mechanical Keyboard",
+                "quantity": 15,
+                "threshold": 5
+            }
+        }
+    },
+    "Aisle B": {
+        "Bin 01": {
+            "ITM-1004": {
+                "name": "HDMI Cable",
+                "quantity": 4,
+                "threshold": 8
+            },
+            "ITM-1005": {
+                "name": "Laptop Stand",
+                "quantity": 18,
+                "threshold": 6
+            }
+        }
+    }
+}
